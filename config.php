@@ -3,7 +3,7 @@
 $host     = "localhost"; // Nama host server database
 $username = "root";      // Username untuk akses database
 $password = "";          // Password untuk akses database
-$database = "idekreatif"; // Nama database yang digunakan
+$database = "idekreatif2"; // Nama database yang digunakan
 
 // Membuat koneksi ke database menggunakan MySQLi
 $conn = mysqli_connect($host, $username, $password, $database);
